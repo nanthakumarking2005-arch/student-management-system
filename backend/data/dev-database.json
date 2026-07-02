@@ -1,0 +1,226 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password_hash": "",
+      "role": "admin",
+      "created_at": "2026-06-30T06:23:24.071Z"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "student_id": "STU-2026-0001",
+      "first_name": "Ava",
+      "last_name": "Patel",
+      "email": "ava.patel@example.com",
+      "phone": "555-0101",
+      "date_of_birth": "2010-05-14",
+      "gender": "Female",
+      "address": "41 Maple Street",
+      "guardian_name": "Rina Patel",
+      "guardian_phone": "555-1101",
+      "admission_date": "2026-01-10",
+      "status": "Active",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 2,
+      "student_id": "STU-2026-0002",
+      "first_name": "Noah",
+      "last_name": "Johnson",
+      "email": "noah.johnson@example.com",
+      "phone": "555-0102",
+      "date_of_birth": "2009-09-22",
+      "gender": "Male",
+      "address": "12 Oak Avenue",
+      "guardian_name": "Mia Johnson",
+      "guardian_phone": "555-1102",
+      "admission_date": "2026-01-10",
+      "status": "Active",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 3,
+      "student_id": "STU-2026-0003",
+      "first_name": "Sophia",
+      "last_name": "Chen",
+      "email": "sophia.chen@example.com",
+      "phone": "555-0103",
+      "date_of_birth": "2010-11-03",
+      "gender": "Female",
+      "address": "8 Pine Road",
+      "guardian_name": "Li Chen",
+      "guardian_phone": "555-1103",
+      "admission_date": "2026-01-10",
+      "status": "Active",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "code": "MATH101",
+      "name": "Mathematics",
+      "description": "Foundational algebra, geometry, and problem solving.",
+      "credits": 4,
+      "teacher_name": "Dr. Rivera",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 2,
+      "code": "SCI101",
+      "name": "Science",
+      "description": "Physics, chemistry, and life science foundations.",
+      "credits": 4,
+      "teacher_name": "Ms. Brooks",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 3,
+      "code": "ENG101",
+      "name": "English",
+      "description": "Reading comprehension, grammar, and writing.",
+      "credits": 3,
+      "teacher_name": "Mr. Allen",
+      "created_at": "2026-06-30T06:23:24.073Z",
+      "updated_at": "2026-06-30T06:23:24.073Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "course_id": 1,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 2,
+      "student_id": 1,
+      "course_id": 2,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 3,
+      "student_id": 2,
+      "course_id": 1,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 4,
+      "student_id": 2,
+      "course_id": 2,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 5,
+      "student_id": 3,
+      "course_id": 1,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 6,
+      "student_id": 3,
+      "course_id": 2,
+      "enrolled_at": "2026-06-30T06:23:24.073Z"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "course_id": 1,
+      "attendance_date": "2026-06-01",
+      "status": "Present",
+      "remarks": "On time",
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 2,
+      "student_id": 2,
+      "course_id": 1,
+      "attendance_date": "2026-06-01",
+      "status": "Present",
+      "remarks": "On time",
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 3,
+      "student_id": 3,
+      "course_id": 1,
+      "attendance_date": "2026-06-01",
+      "status": "Present",
+      "remarks": "On time",
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 4,
+      "student_id": 1,
+      "course_id": 2,
+      "attendance_date": "2026-06-02",
+      "status": "Present",
+      "remarks": null,
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 5,
+      "student_id": 2,
+      "course_id": 2,
+      "attendance_date": "2026-06-02",
+      "status": "Absent",
+      "remarks": null,
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 6,
+      "student_id": 3,
+      "course_id": 2,
+      "attendance_date": "2026-06-02",
+      "status": "Present",
+      "remarks": null,
+      "marked_by": 1,
+      "created_at": "2026-06-30T06:23:24.073Z"
+    }
+  ],
+  "results": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "course_id": 1,
+      "exam_name": "Mid Term",
+      "exam_date": "2026-06-15",
+      "marks_obtained": 86,
+      "max_marks": 100,
+      "percentage": 86,
+      "grade": "B",
+      "remarks": "Good progress",
+      "created_at": "2026-06-30T06:23:24.073Z"
+    },
+    {
+      "id": 2,
+      "student_id": 3,
+      "course_id": 2,
+      "exam_name": "Mid Term",
+      "exam_date": "2026-06-15",
+      "marks_obtained": 93,
+      "max_marks": 100,
+      "percentage": 93,
+      "grade": "A",
+      "remarks": "Excellent work",
+      "created_at": "2026-06-30T06:23:24.073Z"
+    }
+  ],
+  "email_logs": []
+}
