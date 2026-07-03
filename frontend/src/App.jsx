@@ -1,15 +1,21 @@
-import { Route, Routes } from 'react-router-dom';
-import Layout from './components/Layout.jsx';
-import ProtectedRoute from './components/ProtectedRoute.jsx';
-import Attendance from './pages/Attendance.jsx';
-import Courses from './pages/Courses.jsx';
-import Dashboard from './pages/Dashboard.jsx';
-import Login from './pages/Login.jsx';
-import Reports from './pages/Reports.jsx';
-import Results from './pages/Results.jsx';
-import Students from './pages/Students.jsx';
+import { useEffect } from "react";
+import { Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout.jsx";
+import ProtectedRoute from "./components/ProtectedRoute.jsx";
+import Attendance from "./pages/Attendance.jsx";
+import Courses from "./pages/Courses.jsx";
+import Dashboard from "./pages/Dashboard.jsx";
+import Login from "./pages/Login.jsx";
+import Reports from "./pages/Reports.jsx";
+import Results from "./pages/Results.jsx";
+import Students from "./pages/Students.jsx";
+import { testFirestore } from "./testFirestore";
 
-export default function App() {
+function App() {
+  useEffect(() => {
+    testFirestore();
+  }, []);
+
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
@@ -31,3 +37,5 @@ export default function App() {
     </Routes>
   );
 }
+
+export default App;
