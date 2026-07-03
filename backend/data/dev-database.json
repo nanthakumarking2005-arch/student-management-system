@@ -7,6 +7,14 @@
       "password_hash": "",
       "role": "admin",
       "created_at": "2026-06-30T06:23:24.071Z"
+    },
+    {
+      "id": 2,
+      "name": "John Rivera",
+      "email": "teacher@example.com",
+      "password_hash": "",
+      "role": "teacher",
+      "created_at": "2026-06-30T06:23:24.071Z"
     }
   ],
   "students": [

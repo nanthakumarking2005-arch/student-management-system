@@ -5,6 +5,9 @@ import Attendance from './pages/Attendance.jsx';
 import Courses from './pages/Courses.jsx';
 import Dashboard from './pages/Dashboard.jsx';
 import Login from './pages/Login.jsx';
+import LoginSelector from './pages/LoginSelector.jsx';
+import AdminLogin from './pages/AdminLogin.jsx';
+import TeacherLogin from './pages/TeacherLogin.jsx';
 import Reports from './pages/Reports.jsx';
 import Results from './pages/Results.jsx';
 import Students from './pages/Students.jsx';
@@ -12,7 +15,9 @@ import Students from './pages/Students.jsx';
 export default function App() {
   return (
     <Routes>
-      <Route path="/login" element={<Login />} />
+      <Route path="/login" element={<LoginSelector />} />
+      <Route path="/login/admin" element={<AdminLogin />} />
+      <Route path="/login/teacher" element={<TeacherLogin />} />
       <Route
         path="/"
         element={

@@ -2,7 +2,7 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { body } from 'express-validator';
 import { query } from '../config/db.js';
-import { demoAdmin, runtime } from '../config/runtime.js';
+import { demoAdmin, demoTeacher, runtime } from '../config/runtime.js';
 import { ApiError, asyncHandler } from '../utils/errors.js';
 import { validate } from '../middleware/validate.js';
 
@@ -16,17 +16,28 @@ export const login = asyncHandler(async (req, res) => {
   const { email, password } = req.body;
 
   if (runtime.dataMode === 'local-json') {
-    if (email !== demoAdmin.email || password !== demoAdmin.password) {
+    let user = null;
+    
+    // Check admin credentials
+    if (email === demoAdmin.email && password === demoAdmin.password) {
+      user = demoAdmin;
+    }
+    // Check teacher credentials
+    else if (email === demoTeacher.email && password === demoTeacher.password) {
+      user = demoTeacher;
+    }
+    
+    if (!user) {
       throw new ApiError(401, 'Invalid email or password');
     }
 
-    const token = jwt.sign({ id: demoAdmin.id, role: demoAdmin.role }, process.env.JWT_SECRET || 'development-secret-change-me', {
+    const token = jwt.sign({ id: user.id, role: user.role }, process.env.JWT_SECRET || 'development-secret-change-me', {
       expiresIn: process.env.JWT_EXPIRES_IN || '1d'
     });
 
     return res.json({
       token,
-      user: { id: demoAdmin.id, name: demoAdmin.name, email: demoAdmin.email, role: demoAdmin.role }
+      user: { id: user.id, name: user.name, email: user.email, role: user.role }
     });
   }
 
